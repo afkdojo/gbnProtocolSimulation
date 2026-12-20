@@ -1,6 +1,6 @@
 # GBN Protocol Simulation
 
-[![Hits](https://hits.sh/github.com/vmsaif/gbnProtocolSimulation.svg?label=Visits&color=100b75)](https://hits.sh/github.com/vmsaif/gbnProtocolSimulation/)
+[![Hits](https://hits.sh/github.com/afkdojo/gbnProtocolSimulation.svg?label=Visits&color=100b75)](https://hits.sh/github.com/afkdojo/gbnProtocolSimulation/)
 
 This repository contains Python programs that simulate the Go-Back-N (GBN) protocol.
 
@@ -12,7 +12,7 @@ This repository contains Python programs that simulate the Go-Back-N (GBN) proto
 ## How to Run
 Clone the repository to your local machine.
 
-    git clone https://github.com/vmsaif/gbnProtocolSimulation.git
+    git clone https://github.com/afkdojo/gbnProtocolSimulation.git
 
 Navigate to the repository directory using your terminal.
 
